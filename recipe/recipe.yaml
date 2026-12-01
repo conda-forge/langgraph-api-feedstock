@@ -40,7 +40,7 @@ requirements:
     - langsmith >=0.6.3
     - opentelemetry-api >=0.0.1
     - opentelemetry-exporter-otlp-proto-http >=0.0.1
-    - opentelemetry-exporter-prometheus >=0.63b1,<0.64
+    - opentelemetry-exporter-prometheus >=0.63b1,<0.64a
     - opentelemetry-sdk >=0.0.1
     - orjson >=3.9.7
     - prometheus_client >=0.0.1
@@ -56,9 +56,13 @@ requirements:
     - watchfiles >=0.13
     - websockets >=13.0
     - zstandard >=0.23.0
-  run_constraints:
-    - uvloop >=0.18.0
-    - httptools >=0.5.0
+    - if: win
+      then:
+        - __win
+      else:
+        - __unix
+        - uvloop >=0.18.0
+        - httptools >=0.5.0
 
 tests:
   - python:
