@@ -15,7 +15,9 @@ source:
 build:
   number: 0
   noarch: python
-  script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+  script:
+    - python -c "import pathlib; p = pathlib.Path('pyproject.toml'); p.write_text(p.read_text().replace('grpcio>=1.85.0,<1.86.0', 'grpcio>=1.81.0,<1.82.0'))"
+    - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
 requirements:
   host:
