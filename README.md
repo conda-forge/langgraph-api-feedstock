@@ -9,7 +9,7 @@ Package license: Elastic-2.0
 
 Summary: Implements the LangGraph API for rapid development and testing. Build and iterate on LangGraph agents with a tight feedback loop.
 
-This package implements the LangGraph API for rapid development and testing. Build and iterate on LangGraph agents with a tight feedback loop. 
+This package implements the LangGraph API for rapid development and testing. Build and iterate on LangGraph agents with a tight feedback loop.
 The server is backed by a predominently in-memory data store that is persisted to local disk when the server is restarted.
 For production use, see the various deployment options for the LangGraph API, which are backed by a production-grade database.
 
@@ -191,5 +191,7 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@pb01ka](https://github.com/pb01ka/)
 * [@rxm7706](https://github.com/rxm7706/)
+* [@soapy1](https://github.com/soapy1/)
 
