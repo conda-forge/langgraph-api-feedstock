@@ -58,6 +58,7 @@ requirements:
     - watchfiles >=0.13
     - websockets >=13.0
     - zstandard >=0.23.0
+    - mcp >=2.3.0,<3
     - if: win
       then:
         - __win
@@ -81,7 +82,7 @@ about:
   license_file: LICENSE
   summary: Implements the LangGraph API for rapid development and testing. Build and iterate on LangGraph agents with a tight feedback loop.
   description: |
-    This package implements the LangGraph API for rapid development and testing. Build and iterate on LangGraph agents with a tight feedback loop. 
+    This package implements the LangGraph API for rapid development and testing. Build and iterate on LangGraph agents with a tight feedback loop.
     The server is backed by a predominently in-memory data store that is persisted to local disk when the server is restarted.
     For production use, see the various deployment options for the LangGraph API, which are backed by a production-grade database.
 
