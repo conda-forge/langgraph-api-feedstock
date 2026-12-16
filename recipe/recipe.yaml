@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.20.3"
+  version: "0.20.4"
 
 package:
   name: langgraph-api
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/langgraph-api/langgraph_api-${{ version }}.tar.gz
-  sha256: c635af34e1f64838635149b657024c244cedc18e5d92207267b887e1bc0c6c9a
+  sha256: 6744a0c5a28f8a5714e4f8ae5632bb82ef300f6b735e91d5d1c65672ee26862b
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script:
     - python -c "import pathlib; p = pathlib.Path('pyproject.toml'); p.write_text(p.read_text().replace('grpcio>=1.85.0,<1.86.0', 'grpcio>=1.81.0,<1.82.0'))"
