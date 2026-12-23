@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.20.4"
+  version: "0.20.7"
 
 package:
   name: langgraph-api
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/langgraph-api/langgraph_api-${{ version }}.tar.gz
-  sha256: 6744a0c5a28f8a5714e4f8ae5632bb82ef300f6b735e91d5d1c65672ee26862b
+  sha256: 75d56b24b259acd9c12f30ea7c7bbef1ad6e655cc4123ff6a2000aa73573d56d
 
 build:
   number: 0
